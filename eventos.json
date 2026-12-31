@@ -9,11 +9,14 @@
     "heritage": {"name": "Heritage Malta", "url": "https://heritagemalta.mt/whats-on/"},
     "candlelight": {"name": "Candlelight (Fever)", "url": "https://feverup.com/en/malta/candlelight"},
     "big3": {"name": "Classical Music", "url": "https://www.classical-music.com/live-music/giants-of-the-silver-screen-morricone-williams-and-zimmer"},
-    "paul": {"name": "Office Holidays", "url": "https://www.officeholidays.com/holidays/malta/feast-of-st-pauls-shipwreck"}
+    "paul": {"name": "Office Holidays", "url": "https://www.officeholidays.com/holidays/malta/feast-of-st-pauls-shipwreck"},
+    "qala": {"name": "Lost in Malta", "url": "https://lostinmalta.com/events/il-qala-tissahhar-bil-presepji-qala-2026-12-13/"},
+    "spotlight": {"name": "Spotlight Malta", "url": "https://spotlightmalta.com/event/toi-toi-baby-series-around-the-fire-at-studio-theatre"}
   },
   "events": [
     {"source": "manic", "title": "Réveillon oficial de Valletta", "place": "St George’s Square, Valletta", "locality": "MT-60", "days": ["2026-12-31"], "time": "a partir das 22:00, grátis"},
     {"source": "gozo", "title": "Réveillon de Gozo", "place": "Independence Square, Victoria", "locality": "MT-45", "days": ["2026-12-31"], "time": "21:00 às 01:30, grátis"},
+    {"source": "gozo", "title": "A New Year’s Toast, concerto do coro Gaulitanus", "place": "Grand Hotel, Mġarr, Għajnsielem", "locality": "MT-13", "days": ["2027-01-01"], "time": "19:30 às 21:00, grátis, por ordem de chegada"},
     {"source": "manoel", "title": "Peter Pan (pantomima em inglês)", "place": "Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-01-02", "2027-01-03", "2027-01-04", "2027-01-05"]},
     {"source": "manoel", "title": "Concertos de Ano-Novo", "place": "Sala Isouard, Teatru Manoel, Valletta", "locality": "MT-60", "from": "2026-12-29", "to": "2027-01-06", "time": "confira os dias e horários no site"},
     {"source": "manic", "title": "Bella u l-Bestja (pantomima em maltês)", "place": "Mediterranean Conference Centre, Valletta", "locality": "MT-60", "days": ["2027-01-02", "2027-01-03"]},
@@ -28,6 +31,7 @@
     {"source": "manic", "title": "Chegada dos Reis Magos à vila do presépio", "place": "Ta’ Passi, Għajnsielem", "locality": "MT-13", "days": ["2027-01-03"], "time": "15:00 às 17:00, último dia"},
     {"source": "gozo", "title": "Jardins iluminados Villa Rundle", "place": "Villa Rundle, Victoria", "locality": "MT-45", "from": "2026-11-28", "to": "2027-01-06", "time": "até 22:30, grátis"},
     {"source": "gozo", "title": "Presépio napolitano", "place": "Triq ta’ Said, Nadur", "locality": "MT-37", "from": "2026-12-01", "to": "2027-01-06", "time": "17:00 às 21:30, grátis"},
+    {"source": "qala", "title": "Presépios de Qala", "place": "Igreja paroquial de Qala", "locality": "MT-42", "from": "2026-12-13", "to": "2027-01-03", "time": "17:00 às 20:00, grátis"},
     {"source": "manic", "title": "Cavalgada dos Reis Magos", "place": "Xagħra", "locality": "MT-61", "days": ["2027-01-03"], "time": "de manhã"},
     {"source": "manic", "title": "The Light of Joy, concerto de Reis", "place": "Kunvent Santu Wistin, Victoria", "locality": "MT-45", "days": ["2027-01-03"]},
 
@@ -68,6 +72,7 @@
 
     {"source": "manoel", "title": "Visita guiada ao Teatru Manoel", "place": "Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-01-14"]},
     {"source": "manoel", "title": "Affirming Roots", "place": "Sala Isouard, Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-01-20"]},
+    {"source": "spotlight", "title": "Around the Fire, teatro para bebês (0 a 3 anos)", "place": "Studio Theatre, Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-01-23", "2027-01-24", "2027-01-30", "2027-01-31"], "time": "10:00 e 11:30"},
     {"source": "manoel", "title": "Beethoven: Concerto para Piano nº 3", "place": "Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-01-28"]},
     {"source": "manoel", "title": "Beethoven: Sinfonias nº 2 e nº 7", "place": "Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-01-29"]},
     {"source": "manoel", "title": "Ecos do Danúbio e do Cáucaso", "place": "Teatru Manoel, Valletta", "locality": "MT-60", "days": ["2027-02-12"]},

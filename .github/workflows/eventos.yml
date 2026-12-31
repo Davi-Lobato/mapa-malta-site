@@ -33,3 +33,4 @@ jobs:
           git push origin HEAD:main
           # A push made by a workflow does not rebuild the page by itself.
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          git push origin --delete "$GITHUB_REF_NAME"

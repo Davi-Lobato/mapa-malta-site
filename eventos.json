@@ -14,7 +14,7 @@
     "spotlight": {"name": "Spotlight Malta", "url": "https://spotlightmalta.com/event/toi-toi-baby-series-around-the-fire-at-studio-theatre"},
     "mahler": {"name": "Orquestra Filarmônica de Malta", "url": "https://maltaorchestra.com/whats-on/mahlers-9th/"},
     "mpocamara": {"name": "Orquestra Filarmônica de Malta", "url": "https://maltaorchestra.com/events/mpo-chamber-concert-3"},
-    "spazju": {"name": "Spazju Kreattiv", "url": "https://spazjukreattiv.org/"}
+    "spazju": {"name": "Spazju Kreattiv", "url": "https://spazjukreattiv.org/event/il-qarcilla-2/2027-01-29/"}
   },
   "events": [
     {"source": "gozo", "title": "A New Year’s Toast, concerto do coro Gaulitanus", "place": "Grand Hotel, Mġarr, Għajnsielem", "locality": "MT-13", "days": ["2027-01-01"], "time": "19:30 às 21:00, grátis, por ordem de chegada"},
@@ -32,6 +32,7 @@
     {"source": "manic", "title": "Chegada dos Reis Magos à vila do presépio", "place": "Ta’ Passi, Għajnsielem", "locality": "MT-13", "days": ["2027-01-03"], "time": "15:00 às 17:00, último dia"},
     {"source": "gozo", "title": "Jardins iluminados Villa Rundle", "place": "Villa Rundle, Victoria", "locality": "MT-45", "from": "2026-11-28", "to": "2027-01-06", "time": "até 22:30, grátis"},
     {"source": "gozo", "title": "Presépio napolitano", "place": "Triq ta’ Said, Nadur", "locality": "MT-37", "from": "2026-12-01", "to": "2027-01-06", "time": "17:00 às 21:30, grátis"},
+    {"source": "gozo", "title": "Presépio de Frank Mizzi", "place": "Museu de Gozo Il-Ħaġar, Victoria", "locality": "MT-45", "from": "2027-01-02", "to": "2027-01-10", "time": "09:00 às 17:00, grátis"},
     {"source": "gozo", "title": "Rua iluminada de Natal de Nadur", "place": "Triq San Ġwann, Nadur", "locality": "MT-37", "from": "2027-01-01", "to": "2027-01-07", "time": "17:00 às 23:00, grátis"},
     {"source": "qala", "title": "Presépios de Qala", "place": "Igreja paroquial de Qala", "locality": "MT-42", "from": "2026-12-13", "to": "2027-01-03", "time": "17:00 às 20:00; dia 3 também 09:00 às 12:00, grátis"},
     {"source": "manic", "title": "Cavalgada dos Reis Magos", "place": "Xagħra", "locality": "MT-61", "days": ["2027-01-03"], "time": "de manhã"},
@@ -82,9 +83,10 @@
     {"source": "manoel", "title": "Stand-up de Dia dos Namorados", "place": "Studio Theatre, Valletta", "locality": "MT-60", "days": ["2027-02-13"]},
 
     {"source": "big3", "title": "The Big 3: Williams, Morricone e Zimmer", "place": "Malta Fairs & Conventions Centre, Ta’ Qali", "locality": "MT-01", "days": ["2027-01-16"], "time": "19:30, desde € 40"},
+    {"source": "gozo", "title": "Bloom and Banquet, exposição de arte", "place": "Banca Giuratale, Victoria", "locality": "MT-45", "from": "2027-01-08", "to": "2027-01-31", "time": "dias úteis 07:30 às 14:30, fim de semana 09:00 às 12:00; dia 8, 19:00; grátis"},
     {"source": "gozo", "title": "Kantamagħna, festival de canto (8ª edição)", "place": "Teatru Astra, Victoria", "locality": "MT-45", "days": ["2027-01-16"], "time": "19:30 às 22:30, grátis"},
     {"source": "mpocamara", "title": "Concerto de câmara da Filarmônica de Malta", "place": "Robert Samut Hall, Floriana", "locality": "MT-09", "days": ["2027-01-24"], "time": "11:00"},
-    {"source": "spazju", "title": "Il-Qarċilla, teatro de Carnaval (estreia)", "place": "Spazju Kreattiv, Valletta", "locality": "MT-60", "days": ["2027-01-29"], "time": "outras datas até 5 de fevereiro no site"},
+    {"source": "spazju", "title": "Il-Qarċilla, teatro de Carnaval", "place": "Spazju Kreattiv, Valletta", "locality": "MT-60", "days": ["2027-01-29", "2027-01-30", "2027-02-04", "2027-02-05"], "time": "20:00"},
     {"source": "candlelight", "title": "Candlelight: Mozart e Bach; Vivaldi", "place": "Concatedral de São João, Valletta", "locality": "MT-60", "days": ["2027-01-15"], "time": "19:00 e 21:30"},
     {"source": "candlelight", "title": "Candlelight: Ed Sheeran e Coldplay; Michael Jackson", "place": "The Phoenicia, Floriana", "locality": "MT-09", "days": ["2027-01-29"], "time": "19:00 e 21:00"},
     {"source": "candlelight", "title": "Candlelight: Disney; Hans Zimmer", "place": "The Phoenicia, Floriana", "locality": "MT-09", "days": ["2027-01-30"], "time": "19:00 e 21:00"},

@@ -78,3 +78,11 @@ Localidades (Gozo: MT-10, 13, 14, 16, 22, 36, 37, 42, 45, 50, 52, 61, 62, 65; Co
 - MT-66 Żebbuġ (Malta)
 - MT-67 Żejtun
 - MT-68 Żurrieq
+
+## Cuidados na pesquisa
+
+- A agenda de eventsingozo.com mostra só alguns eventos por página, a partir do dia pedido. Um evento que se repete precisa
+  ser conferido na própria página dele, dia a dia (`/event/nome/AAAA-MM-DD/`; um dia que não existe leva a outra data).
+  Não liste só os dias em que ele apareceu na agenda.
+- Sites que juntam eventos de outros (Spotlight Malta, Oazis, What's On) não bastam sozinhos para um evento novo: confirme
+  a data com o teatro, o organizador ou a venda oficial de ingressos. Sem essa confirmação, deixe de fora.

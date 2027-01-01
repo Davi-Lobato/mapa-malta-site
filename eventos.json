@@ -14,8 +14,7 @@
     "spotlight": {"name": "Spotlight Malta", "url": "https://spotlightmalta.com/event/toi-toi-baby-series-around-the-fire-at-studio-theatre"},
     "mahler": {"name": "Orquestra Filarmônica de Malta", "url": "https://maltaorchestra.com/whats-on/mahlers-9th/"},
     "mpocamara": {"name": "Orquestra Filarmônica de Malta", "url": "https://maltaorchestra.com/events/mpo-chamber-concert-3"},
-    "spazju": {"name": "Spazju Kreattiv", "url": "https://spazjukreattiv.org/"},
-    "concertos": {"name": "Spotlight Malta", "url": "https://spotlightmalta.com/events/concerts"}
+    "spazju": {"name": "Spazju Kreattiv", "url": "https://spazjukreattiv.org/"}
   },
   "events": [
     {"source": "gozo", "title": "A New Year’s Toast, concerto do coro Gaulitanus", "place": "Grand Hotel, Mġarr, Għajnsielem", "locality": "MT-13", "days": ["2027-01-01"], "time": "19:30 às 21:00, grátis, por ordem de chegada"},
@@ -33,7 +32,7 @@
     {"source": "manic", "title": "Chegada dos Reis Magos à vila do presépio", "place": "Ta’ Passi, Għajnsielem", "locality": "MT-13", "days": ["2027-01-03"], "time": "15:00 às 17:00, último dia"},
     {"source": "gozo", "title": "Jardins iluminados Villa Rundle", "place": "Villa Rundle, Victoria", "locality": "MT-45", "from": "2026-11-28", "to": "2027-01-06", "time": "até 22:30, grátis"},
     {"source": "gozo", "title": "Presépio napolitano", "place": "Triq ta’ Said, Nadur", "locality": "MT-37", "from": "2026-12-01", "to": "2027-01-06", "time": "17:00 às 21:30, grátis"},
-    {"source": "gozo", "title": "Rua iluminada de Natal de Nadur", "place": "Triq San Ġwann, Nadur", "locality": "MT-37", "days": ["2027-01-02", "2027-01-07"], "time": "17:00 às 23:00, grátis"},
+    {"source": "gozo", "title": "Rua iluminada de Natal de Nadur", "place": "Triq San Ġwann, Nadur", "locality": "MT-37", "from": "2027-01-01", "to": "2027-01-07", "time": "17:00 às 23:00, grátis"},
     {"source": "qala", "title": "Presépios de Qala", "place": "Igreja paroquial de Qala", "locality": "MT-42", "from": "2026-12-13", "to": "2027-01-03", "time": "17:00 às 20:00; dia 3 também 09:00 às 12:00, grátis"},
     {"source": "manic", "title": "Cavalgada dos Reis Magos", "place": "Xagħra", "locality": "MT-61", "days": ["2027-01-03"], "time": "de manhã"},
     {"source": "manic", "title": "The Light of Joy, concerto de Reis", "place": "Kunvent Santu Wistin, Victoria", "locality": "MT-45", "days": ["2027-01-03"]},
@@ -91,7 +90,6 @@
     {"source": "candlelight", "title": "Candlelight: Disney; Hans Zimmer", "place": "The Phoenicia, Floriana", "locality": "MT-09", "days": ["2027-01-30"], "time": "19:00 e 21:00"},
     {"source": "candlelight", "title": "Candlelight: O Senhor dos Anéis; ABBA", "place": "The Phoenicia, Floriana", "locality": "MT-09", "days": ["2027-02-06"], "time": "19:00 e 21:00"},
     {"source": "candlelight", "title": "Candlelight de Dia dos Namorados", "place": "The Phoenicia, Floriana", "locality": "MT-09", "days": ["2027-02-13"], "time": "19:00 e 21:00"},
-    {"source": "concertos", "title": "Mamma Mia! (musical)", "place": "Mediterranean Conference Centre, Valletta", "locality": "MT-60", "days": ["2027-02-12", "2027-02-13", "2027-02-14"]},
 
     {"source": "festivals", "title": "Carnaval de Malta", "place": "Valletta", "locality": "MT-60", "from": "2027-02-05", "to": "2027-02-09", "time": "programa ainda não publicado"},
     {"source": "gozo", "title": "Carnaval de Gozo: desfile de abertura", "place": "Republic Street, Victoria", "locality": "MT-45", "days": ["2027-01-30"], "time": "19:30 às 22:00, grátis"},
